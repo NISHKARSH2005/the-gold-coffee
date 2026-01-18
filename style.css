@@ -1,0 +1,177 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'playfair display', serif;
+    background-color: #121212;
+}
+.nav{
+    width: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #f5f5f5;
+    margin: 20px;
+    border-radius: 10px;
+    height: 100px;
+}
+.navimg{
+    width: 80px;
+    height: auto;
+    border-radius: 10px;
+    margin: 10px 10px 10px 30px ;
+}
+.navul{
+    display: flex;
+    list-style: none;
+    margin: 30px 30px 30px 0px ;
+    text-align: center;
+}
+.navul li{
+    margin: 0px 20px;
+    /* padding-top: 10px; */
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+.navul li a{
+    text-decoration: none;
+    color: #D4AF37;
+    text-align: center;
+}
+.mainsection{
+    margin-top: 50px;
+    padding-left: 60px;
+    height: auto;
+}
+.mainsection h1{
+    color: #D4AF37;
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.mainsection p{
+    color: #f5f5f5;
+    font-weight: normal;
+    font-size: 20px;
+    width: 450px;
+    text-align: left;
+    line-height: 1.5;
+}
+.mainsection button{
+    background-color: #f5f5f5;
+    font-weight: bold;
+    color: #121212;
+    border-radius:  40px 0  40px 0;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 30px;
+    margin: 50px 0 0 0;
+}
+
+.head{
+    margin-top: 100px;
+    text-align: center;
+    color: #D4AF37;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+#ourspecs{
+    display: flex;
+    justify-content: space-around;
+    margin: 50px;
+    gap: 40px;
+}
+.org , .fai , .fair{
+    background-color: #f5f5f5;
+    border-radius: 40px 0 40px 0;
+    padding: 20px;
+    width: 376px;
+    height: auto;
+    
+}
+
+.org h3{
+    color: #121212;
+    text-align: center;
+    padding-bottom: 20px;
+}
+.org p{
+    color: #121212;
+    font-size: 16px;
+    letter-spacing: 12%;
+    line-height: 1.5;
+}
+
+.fai h3{
+    color: #121212;
+    text-align: center;
+    padding-bottom: 20px;
+}
+.fai p{
+    color: #121212;
+    font-size: 16px;
+    letter-spacing: 12%;
+    line-height: 1.5;
+}.fair h3{
+    color: #121212;
+    text-align: center;
+    padding-bottom: 20px;
+}
+.fair p{
+    color: #121212;
+    font-size: 16px;
+    letter-spacing: 12%;
+    line-height: 1.5;
+}
+/* responsive design */
+@media (max-width: 768px) {
+    .nav{
+        width: 100%;
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+    }
+    .navimg{
+        width: 40px;
+        height: auto;
+        margin: 10px auto;
+    }
+    .navul {
+        margin: 20px 0;
+        flex-direction: column; /* Stack menu links */
+        gap: 10px;
+    }
+    .mainsection{
+        text-align: center;
+    }
+    .mainsection p{
+        padding-left: 20px;
+        width: 100%;
+        /* font-size: 75px; */
+    }
+    .mainsection button{
+        margin: 20px auto;
+    }
+
+    .head{
+        font-size: 30px;
+        text-align: center;
+    }
+    #ourspecs{
+        flex-direction: column;
+        align-items: center;
+    }
+    .org , .fai , .fair{
+        width: 90%;
+        margin-bottom: 20px;
+    }
+}
